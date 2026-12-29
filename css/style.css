@@ -1869,6 +1869,48 @@ h1, h2, h3, h4 {
   gap: var(--space-4);
   padding-block: var(--space-5);
   border-bottom: 1px solid var(--border-color);
+  transition: border-color var(--duration-fast) var(--ease-standard);
+}
+
+.contact-row:hover {
+  border-bottom-color: var(--border-strong);
+}
+
+.contact-row__main {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.contact-row__icon {
+  width: 42px;
+  height: 42px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition:
+    border-color var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+.contact-row__icon--brand img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.contact-row:hover .contact-row__icon {
+  border-color: var(--accent-blue-border);
+  background-color: var(--accent-blue-soft);
+  color: var(--accent-blue);
+}
+
+.contact-row__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
 }
 
 .contact-row__label {
