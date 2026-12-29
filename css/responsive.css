@@ -15,7 +15,13 @@
 
   .project-card__body {
     position: static;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
     background-color: var(--bg-dark);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     padding: var(--space-6);
   }
 
