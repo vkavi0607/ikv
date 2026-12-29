@@ -13,10 +13,18 @@
     gap: var(--space-8);
   }
 
-  .project-card__body,
-  .project-card--reverse .project-card__body {
-    width: 92%;
-    margin: -48px auto 0;
+  .project-card__body {
+    position: static;
+    background-color: var(--bg-dark);
+    padding: var(--space-6);
+  }
+
+  .project-card__media::after {
+    background: linear-gradient(
+      to top,
+      rgba(10, 17, 31, 0.72) 0%,
+      rgba(10, 17, 31, 0) 45%
+    );
   }
 
   .case-hero__grid {
@@ -51,16 +59,10 @@
     position: static;
   }
 
-  .project-card__body,
-  .project-card--reverse .project-card__body {
+  .project-card__results {
     width: 100%;
-    margin: 0;
-    border-top: none;
-    box-shadow: none;
-  }
-
-  .project-card:hover .project-card__body {
-    transform: none;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
   }
 
   .footer-grid {
