@@ -51,7 +51,7 @@ Hybrid multi-page static site configured with `cleanUrls: true` and `trailingSla
 | Clean Route | Source File | Indexable | Purpose |
 | :--- | :--- | :--- | :--- |
 | `/` | `index.html` | Yes (`index, follow`) | Primary editorial homepage containing Preloader, Header, Hero, Metrics, About + Credentials, Skills & Tools, Experience, 2 Featured Projects, Contact (with exclusive Resume download), and Footer |
-| `/projects/ashmijaincolor` | `projects/ashmijaincolor.html` | Yes (`index, follow`) | Agency-style case study for Ashmi Jain Color (`www.ashmijaincolor.in`) |
+| `/projects/ashmijaincolor` | `projects/ashmijaincolor.html` | Yes (`index, follow`) | Agency-style case study for Ashmija in Color (`www.ashmijaincolor.in`) |
 | `/projects/arun-prasath` | `projects/arun-prasath.html` | Yes (`index, follow`) | Agency-style case study for Arun Prasath P (`arunprasathp.vercel.app`) |
 | `/projects/ashmi-jain-color` | *(301 redirect in `vercel.json`)* | Redirect | Permanent redirect → `/projects/ashmijaincolor` |
 | `/404` | `404.html` | No (`noindex, follow`) | Custom editorial Not Found page with recovery links |
@@ -72,7 +72,7 @@ IKVDM/
 ├── README.md                            # Master project documentation (this file)
 │
 ├── projects/
-│   ├── ashmijaincolor.html              # Case Study 01 — Ashmi Jain Color
+│   ├── ashmijaincolor.html              # Case Study 01 — Ashmija in Color
 │   └── arun-prasath.html                # Case Study 02 — Arun Prasath P
 │
 ├── css/                                 # Strict load order
@@ -311,7 +311,7 @@ Defined in **`css/components.css`** and **`css/style.css`**:
 
 Both case studies follow a consistent **7-part agency structure** (`Overview → Objectives → Role → Implementation → Results → Mockups & Gallery → Technologies`), plus breadcrumb navigation, lightbox cover preview, live website link, and a 2-column **Related Project** preview card:
 
-- **Case Study 01 — Ashmi Jain Color** (`projects/ashmijaincolor.html` → `/projects/ashmijaincolor`)
+- **Case Study 01 — Ashmija in Color** (`projects/ashmijaincolor.html` → `/projects/ashmijaincolor`)
   - Live URL: [https://www.ashmijaincolor.in](https://www.ashmijaincolor.in) · Period: May 2026 – July 2026
   - Stack: HTML, CSS, JavaScript, Supabase/PostgreSQL, Python
   - Features built: Gallery, Testimonials, FAQ, Contact Form, Python-based AI Review Replies, On-page SEO
@@ -360,7 +360,7 @@ Engineered strictly with GPU-composited CSS (`transform`, `opacity`, `clip-path`
 | Page | Intent | Primary Keywords | Supporting Keywords |
 | :--- | :--- | :--- | :--- |
 | `/` | Navigational / Commercial | `Kaviyarasu Velu`, `SEO & Digital Marketing Specialist` | `Kaviyarasu Velu SEO`, `SEO Specialist portfolio`, `Digital Marketing Specialist portfolio`, `SEO and website development`, `SEO freelancer India`, `Freelance SEO specialist` |
-| `/projects/ashmijaincolor` | Informational / Proof | `Ashmi Jain Color case study`, `mural artist website SEO` | `on-page SEO case study`, `Supabase PostgreSQL website`, `Python AI review replies` |
+| `/projects/ashmijaincolor` | Informational / Proof | `Ashmija in Color case study`, `mural artist website SEO` | `on-page SEO case study`, `Supabase PostgreSQL website`, `Python AI review replies` |
 | `/projects/arun-prasath` | Informational / Proof | `Arun Prasath P personal branding website` | `responsive portfolio website`, `Formspree contact form Vercel`, `SEO implementation portfolio` |
 | `/404` | Error Handling | — (`noindex, follow`) | Not targeted for search |
 
@@ -369,7 +369,7 @@ Engineered strictly with GPU-composited CSS (`transform`, `opacity`, `clip-path`
 | Page | `<title>` | Canonical | Social Card |
 | :--- | :--- | :--- | :--- |
 | `/` | `Kaviyarasu Velu \| SEO & Digital Marketing Specialist` | `https://ikv.in/` | `ikv-og-card.png` (`1200×630`) |
-| `/projects/ashmijaincolor` | `Ashmi Jain Color — Case Study \| Kaviyarasu Velu` | `https://ikv.in/projects/ashmijaincolor` | `ikv-og-card.png` (`1200×630`) |
+| `/projects/ashmijaincolor` | `Ashmija in Color — Case Study \| Kaviyarasu Velu` | `https://ikv.in/projects/ashmijaincolor` | `ikv-og-card.png` (`1200×630`) |
 | `/projects/arun-prasath` | `Arun Prasath Personal Branding Website — Case Study \| Kaviyarasu Velu` | `https://ikv.in/projects/arun-prasath` | `ikv-og-card.png` (`1200×630`) |
 | `/404` | `Page Not Found (404) \| Kaviyarasu Velu` | *(omitted)* | `noindex, follow` |
 
@@ -393,7 +393,7 @@ Engineered strictly with GPU-composited CSS (`transform`, `opacity`, `clip-path`
 | `ikv-symbol-light-512.png` (preloader) | `512×512` | eager | `""` (decorative inside `aria-hidden="true"`) |
 | `kaviyarasu-portrait-800.jpg` (hero LCP) | `800×1046` | eager, `fetchpriority="high"` | `"Kaviyarasu Velu professional portrait"` |
 | `ikv-og-card.png` (meta) | `1200×630` | meta | Descriptive `og:image:alt` & `twitter:image:alt` per page |
-| `ashmijaincolor-thumb.svg` | `1440×900` | lazy (cards) / eager + `fetchpriority="high"` (cover) | `"Placeholder desktop and mobile mockup for Ashmi Jain Color website"` |
+| `ashmijaincolor-thumb.svg` | `1440×900` | lazy (cards) / eager + `fetchpriority="high"` (cover) | `"Placeholder desktop and mobile mockup for Ashmija in Color website"` |
 | `arun-prasath-thumb.svg` | `1440×900` | lazy (cards) / eager + `fetchpriority="high"` (cover) | `"Placeholder desktop and mobile mockup for Arun Prasath P personal branding website"` |
 | `assets/icons/tools/*.svg` (16 icons) | `36×36` | lazy | `"<Tool Name> logo"` |
 | Case-study tech stack inline icons | `18×18` | eager | `""` (adjacent visible text names each technology) |
