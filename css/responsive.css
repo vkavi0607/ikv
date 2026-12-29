@@ -1,0 +1,276 @@
+/* ==========================================================================
+   IKV.IN — Responsive Layouts & Purpose-Built Mobile Design
+   Mobile is treated as a deliberately composed editorial experience.
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .capability-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero__grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: var(--space-8);
+  }
+
+  .project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card__media {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .project-card--reverse .project-card__media {
+    order: 0;
+    border-left: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .case-hero__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .case-hero__cta {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 860px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .about-editorial,
+  .credentials-grid,
+  .experience-layout,
+  .contact-grid,
+  .case-section {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: span 2;
+  }
+
+  .metrics-strip__grid,
+  .case-meta-bar__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric-cell,
+  .case-meta-item {
+    padding: var(--space-5);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .metric-cell:first-child,
+  .case-meta-item:first-child {
+    padding-left: var(--space-5);
+  }
+
+  .metric-cell:nth-child(2n),
+  .case-meta-item:nth-child(2n) {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .metric-cell:nth-child(2n+1),
+  .case-meta-item:nth-child(2n+1) {
+    padding-left: 0;
+  }
+
+  .metric-cell:nth-last-child(-n+2),
+  .case-meta-item:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+}
+
+/* Dedicated Mobile Redesign (<= 720px) */
+@media (max-width: 720px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .hero {
+    padding-top: var(--space-6);
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+    padding-bottom: var(--space-8);
+  }
+
+  .hero__content {
+    order: 1;
+    padding-bottom: 0;
+  }
+
+  .hero__media {
+    order: 2;
+    justify-self: stretch;
+    max-width: 100%;
+  }
+
+  .hero__portrait-frame {
+    aspect-ratio: 4 / 4.2;
+  }
+
+  .hero__portrait-accent {
+    top: -8px;
+    right: -8px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .hero__eyebrow-row {
+    gap: var(--space-3);
+    margin-bottom: var(--space-5);
+  }
+
+  .hero__title {
+    font-size: clamp(2.05rem, 8.6vw, 3rem);
+    line-height: 1.04;
+    margin-bottom: var(--space-5);
+    max-width: 100%;
+  }
+
+  .hero__identity {
+    margin-bottom: var(--space-4);
+  }
+
+  .hero__subtitle {
+    font-size: 1rem;
+    margin-bottom: var(--space-6);
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .section-header {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+    align-items: start;
+  }
+
+  .strength-row {
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .strength-row:hover {
+    padding-left: var(--space-5);
+  }
+
+  .about-chapter--direction {
+    padding: var(--space-5);
+  }
+
+  .capability-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tools-grid,
+  .tools-grid--three,
+  .tools-grid--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tools-grid--three .tool-card:last-child {
+    grid-column: span 2;
+  }
+
+  .tool-card {
+    min-height: 112px;
+    padding: var(--space-5) var(--space-3);
+  }
+
+  .project-card__results,
+  .case-results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .project-card__actions .btn {
+    width: 100%;
+  }
+
+  .project-card__actions .text-link {
+    justify-content: center;
+    align-self: center;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  .case-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-slot--wide {
+    grid-column: span 1;
+    aspect-ratio: 16 / 10;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .footer-brand {
+    grid-column: span 1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .preloader__skip {
+    bottom: var(--space-4);
+    right: var(--space-4);
+  }
+}
+
+@media (max-width: 420px) {
+  .metric-cell__value {
+    font-size: 1.75rem;
+  }
+
+  .case-hero__cta .btn {
+    width: 100%;
+  }
+
+  .resume-card__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

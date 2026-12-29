@@ -1,0 +1,280 @@
+/* ==========================================================================
+   IKV.IN — Animations & Micro-interactions
+   Performance-conscious transforms & opacity only + reduced-motion support.
+   ========================================================================== */
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+}
+
+body.is-page-ready {
+  animation: pageFadeIn 0.45s var(--ease-standard) both;
+}
+
+body.is-exiting {
+  opacity: 0;
+  transition: opacity 0.22s var(--ease-standard);
+}
+
+.hero__status-dot {
+  animation: subtlePulse 2.8s ease-in-out infinite;
+}
+
+/* Scroll Reveal System (JS progressive enhancement) */
+.js-enabled [data-reveal] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.72s var(--ease-out-expo),
+    transform 0.72s var(--ease-out-expo);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.js-enabled [data-reveal="left"] {
+  transform: translateX(-24px);
+}
+
+.js-enabled [data-reveal="right"] {
+  transform: translateX(24px);
+}
+
+.js-enabled [data-reveal="clip"] {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.85s var(--ease-out-expo);
+  will-change: clip-path;
+}
+
+.js-enabled [data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.js-enabled [data-reveal="clip"].is-visible {
+  clip-path: inset(0 0 0 0);
+}
+
+/* Image subtle zoom wrapper */
+.reveal-image-wrap {
+  overflow: hidden;
+}
+
+.js-enabled .reveal-image-wrap img {
+  transform: scale(1.06);
+  transition: transform 1.05s var(--ease-out-expo);
+}
+
+.js-enabled .reveal-image-wrap.is-visible img {
+  transform: scale(1);
+}
+
+/* Hero Stagger on Reveal (triggered once preloader exits or immediately) */
+.js-enabled .hero-animate {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.75s var(--ease-out-expo),
+    transform 0.75s var(--ease-out-expo);
+  transition-delay: var(--hero-delay, 0ms);
+}
+
+.js-enabled.hero-ready .hero-animate {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Masked Editorial Headline Reveal */
+.js-enabled .hero-line__inner {
+  transform: translateY(108%);
+  opacity: 0;
+  transition:
+    transform 0.85s var(--ease-out-expo),
+    opacity 0.55s var(--ease-standard);
+  transition-delay: var(--line-delay, 0ms);
+  will-change: transform, opacity;
+}
+
+.js-enabled.hero-ready .hero-line__inner {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+/* Subtle Portrait Curtain & Settle Entrance */
+.js-enabled .hero-portrait-reveal {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.95s var(--ease-out-expo) 120ms;
+  will-change: clip-path;
+}
+
+.js-enabled .hero-portrait-reveal img {
+  transform: scale(1.06);
+  transition: transform 1.2s var(--ease-out-expo) 120ms;
+  will-change: transform;
+}
+
+.js-enabled.hero-ready .hero-portrait-reveal {
+  clip-path: inset(0 0 0 0);
+}
+
+.js-enabled.hero-ready .hero-portrait-reveal img {
+  transform: scale(1);
+}
+
+/* Preloader Logo Draw & Progress Easing */
+.preloader__logo path,
+.preloader__logo circle {
+  transition: stroke-dashoffset 0.78s var(--ease-out-expo);
+}
+
+.preloader__bar {
+  transition: transform 0.52s var(--ease-out-expo);
+}
+
+/* Editorial Section Header Rule Draw */
+.js-enabled .section-header[data-reveal] {
+  position: relative;
+  border-bottom-color: transparent;
+}
+
+.js-enabled .section-header[data-reveal]::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: var(--border-color);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.9s var(--ease-out-expo) 120ms;
+}
+
+.js-enabled .section--cobalt .section-header[data-reveal]::after {
+  background-color: var(--divider-cobalt);
+}
+
+.js-enabled .section--dark .section-header[data-reveal]::after {
+  background-color: var(--border-dark);
+}
+
+.js-enabled .section-header[data-reveal].is-visible::after {
+  transform: scaleX(1);
+}
+
+/* Subtle Pointer-Only Button & Card Lift Micro-Interaction */
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    transform: translateY(-1.5px);
+  }
+
+  .btn:active {
+    transform: translateY(0);
+  }
+
+  .project-card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* Mobile Drawer Staggered Item Entrance */
+.js-enabled .mobile-drawer__item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.4s var(--ease-out-expo),
+    transform 0.4s var(--ease-out-expo);
+}
+
+.js-enabled .mobile-drawer.is-open .mobile-drawer__item {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.js-enabled .mobile-drawer.is-open .mobile-drawer__item:nth-child(1) { transition-delay: 40ms; }
+.js-enabled .mobile-drawer.is-open .mobile-drawer__item:nth-child(2) { transition-delay: 85ms; }
+.js-enabled .mobile-drawer.is-open .mobile-drawer__item:nth-child(3) { transition-delay: 130ms; }
+.js-enabled .mobile-drawer.is-open .mobile-drawer__item:nth-child(4) { transition-delay: 175ms; }
+.js-enabled .mobile-drawer.is-open .mobile-drawer__item:nth-child(5) { transition-delay: 220ms; }
+
+/* Tactile Press Feedback for Touch & Click */
+.tool-card:active .tool-card__icon {
+  transform: scale(1.04);
+}
+
+/* Scroll Progress Hairline */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent-blue);
+  transform-origin: left center;
+  transform: scaleX(0);
+  z-index: calc(var(--z-header) + 1);
+  pointer-events: none;
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-enabled [data-reveal],
+  .js-enabled [data-reveal="clip"],
+  .js-enabled .hero-animate,
+  .js-enabled .hero-line__inner,
+  .js-enabled .hero-portrait-reveal,
+  .js-enabled .mobile-drawer__item {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  .js-enabled .reveal-image-wrap img,
+  .js-enabled .hero-portrait-reveal img {
+    transform: none !important;
+  }
+
+  .js-enabled .section-header[data-reveal]::after {
+    transform: scaleX(1) !important;
+  }
+
+  .preloader {
+    display: none !important;
+  }
+}
