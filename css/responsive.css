@@ -56,6 +56,10 @@
     gap: var(--space-8);
   }
 
+  .experience-meta {
+    position: static;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -229,6 +233,18 @@
     flex-direction: column;
     align-items: flex-start;
     gap: var(--space-3);
+  }
+
+  .experience-list__item {
+    grid-template-columns: 36px minmax(0, 1fr);
+    padding: var(--space-4) var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .experience-list__tag {
+    grid-column: 2;
+    width: fit-content;
+    margin-top: var(--space-1);
   }
 
   .case-gallery {
