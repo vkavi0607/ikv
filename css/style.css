@@ -1,7 +1,7 @@
 /* ==========================================================================
-   IKV.IN — Core Editorial Layout & Section Styles
+   KAVIYARASUVELU.IN — Core Editorial Layout & Section Styles
    Design tokens live in css/tokens.css
-   Owner: Kaviyarasu Velu | SEO & Digital Marketing Specialist
+   Owner: Kaviyarasu Velu | Web Developer & Digital Marketing Executive
    ========================================================================== */
 
 /* Base Reset */
@@ -391,7 +391,7 @@ h1, h2, h3, h4 {
 .preloader__logo path,
 .preloader__logo circle {
   stroke: var(--text-inverse);
-  stroke-width: 16;
+  stroke-width: 3;
   stroke-linecap: butt;
   stroke-linejoin: round;
   fill: none;

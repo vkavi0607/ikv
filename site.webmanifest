@@ -1,19 +1,19 @@
 {
-  "name": "Kaviyarasu Velu — IKV.IN",
-  "short_name": "IKV.IN",
-  "description": "Portfolio of Kaviyarasu Velu, SEO & Digital Marketing Specialist.",
+  "name": "Kaviyarasu Velu — KAVIYARASUVELU.IN",
+  "short_name": "KAVIYARASUVELU.IN",
+  "description": "Portfolio of Kaviyarasu Velu, Web Developer & Digital Marketing Executive.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0A111F",
   "theme_color": "#0A111F",
   "icons": [
     {
-      "src": "/assets/images/logo/ikv-icon-192.png",
+      "src": "/assets/images/logo/kv-icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/assets/images/logo/ikv-icon-512.png",
+      "src": "/assets/images/logo/kv-icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

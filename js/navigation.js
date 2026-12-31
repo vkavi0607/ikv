@@ -1,5 +1,5 @@
 /**
- * IKV.IN — Navigation Controller
+ * KAVIYARASUVELU.IN — Navigation Controller
  * Handles sticky header state, scroll progress bar, active section ScrollSpy,
  * and accessible mobile navigation drawer.
  */

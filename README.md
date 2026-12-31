@@ -1,7 +1,7 @@
-# IKV.IN — Kaviyarasu Velu | Personal Portfolio Website
+# KAVIYARASUVELU.IN — Kaviyarasu Velu | Personal Portfolio Website
 
-> **Production-ready creative-editorial personal portfolio for Kaviyarasu Velu — SEO & Digital Marketing Specialist.**  
-> **Live Domain:** [https://ikv.in](https://ikv.in) · **Stack:** HTML5 · CSS3 · Vanilla JavaScript · GitHub · Vercel · Formspree
+> **Production-ready creative-editorial personal portfolio for Kaviyarasu Velu — Web Developer & Digital Marketing Executive.**  
+> **Live Domain:** [https://kaviyarasuvelu.in](https://kaviyarasuvelu.in) · **Stack:** HTML5 · CSS3 · Vanilla JavaScript · GitHub · Vercel · Formspree
 
 ---
 
@@ -31,14 +31,14 @@
 
 ## 1. Project Overview & Positioning
 
-**IKV.IN** is a custom-built, framework-free personal portfolio designed to establish credibility, demonstrate practical SEO and web-development execution, and convert visitors into interviews, collaborations, or freelance enquiries.
+**KAVIYARASUVELU.IN** is a custom-built, framework-free personal portfolio designed to establish credibility, demonstrate practical SEO and web-development execution, and convert visitors into interviews, collaborations, or freelance enquiries.
 
 - **Owner:** Kaviyarasu Velu
-- **Title:** SEO & Digital Marketing Specialist
+- **Title:** Web Developer & Digital Marketing Executive
 - **Location:** Nungambakkam, Chennai, Tamil Nadu, India
 - **Email:** `ikaviyarasuvelu@gmail.com`
 - **Phone / WhatsApp:** `+91 8883094601` (`https://wa.me/918883094601`)
-- **LinkedIn:** [linkedin.com/in/kaviyarasu-v-3853473a2](https://www.linkedin.com/in/kaviyarasu-v-3853473a2)
+- **LinkedIn:** [linkedin.com/in/kaviyarasuvelu](https://www.linkedin.com/in/kaviyarasuvelu/)
 - **Target Audience:** HR recruiters, Digital Marketing Managers, SEO agencies, business owners, and potential freelance clients.
 - **Core Principle:** Zero fabricated achievements, zero invented client objectives, zero fake proficiency ratings, zero exposed API secrets, and zero unnecessary frontend frameworks.
 
@@ -84,7 +84,7 @@ IKVDM/
 │   └── responsive.css                   # Breakpoint rules (1024px, 860px, 720px, 420px)
 │
 ├── js/                                  # Modular Vanilla JS (deferred, zero frameworks)
-│   ├── preloader.js                     # Branded IKV symbol outline draw + quote + failsafe
+│   ├── preloader.js                     # Branded KV symbol outline draw + quote + failsafe
 │   ├── navigation.js                    # Sticky header, scroll progress, ScrollSpy, mobile drawer
 │   ├── animations.js                    # IntersectionObserver reveals, counters, safety fallback
 │   ├── contact.js                       # Validation, honeypot, timing check, Formspree async submit
@@ -126,18 +126,18 @@ IKVDM/
     │       └── x.svg
     └── images/
         ├── logo/
-        │   ├── ikv-logo-full-original.png   # Unmodified master upload (symbol + wordmark)
-        │   ├── ikv-symbol.png               # 256×256 transparent original-color symbol (light surfaces)
-        │   ├── ikv-symbol-512.png           # 512×512 high-res original-color symbol
-        │   ├── ikv-symbol-light.png         # 256×256 pure-white symbol (dark/cobalt surfaces)
-        │   ├── ikv-symbol-light-512.png     # 512×512 high-res white symbol (preloader crossfade)
-        │   ├── ikv-favicon-16.png           # Browser favicon (16×16)
-        │   ├── ikv-favicon-32.png           # Browser favicon (32×32)
-        │   ├── ikv-favicon-64.png           # Browser favicon (64×64)
-        │   ├── ikv-apple-touch-icon.png     # iOS Home Screen icon (180×180)
-        │   ├── ikv-icon-192.png             # Web App Manifest icon (192×192)
-        │   ├── ikv-icon-512.png             # Web App Manifest icon (512×512)
-        │   └── ikv-og-card.png              # Branded social sharing preview card (1200×630)
+        │   ├── kv-logo-full-original.png   # Unmodified master upload (symbol + wordmark)
+        │   ├── kv-symbol.png               # 256×256 transparent original-color symbol (light surfaces)
+        │   ├── kv-symbol-512.png           # 512×512 high-res original-color symbol
+        │   ├── kv-symbol-light.png         # 256×256 pure-white symbol (dark/cobalt surfaces)
+        │   ├── kv-symbol-light-512.png     # 512×512 high-res white symbol (preloader crossfade)
+        │   ├── kv-favicon-16.png           # Browser favicon (16×16)
+        │   ├── kv-favicon-32.png           # Browser favicon (32×32)
+        │   ├── kv-favicon-64.png           # Browser favicon (64×64)
+        │   ├── kv-apple-touch-icon.png     # iOS Home Screen icon (180×180)
+        │   ├── kv-icon-192.png             # Web App Manifest icon (192×192)
+        │   ├── kv-icon-512.png             # Web App Manifest icon (512×512)
+        │   └── kv-og-card.png              # Branded social sharing preview card (1200×630)
         ├── profile/
         │   ├── kaviyarasu-portrait.jpg      # Original studio portrait upload
         │   └── kaviyarasu-portrait-800.jpg  # Optimised 800×1046 portrait used in hero (LCP)
@@ -154,11 +154,11 @@ The supplied IKV logo artwork is preserved faithfully with **zero distortion, re
 
 | Variant | File | Surface | Usage |
 | :--- | :--- | :--- | :--- |
-| Master Archive | `ikv-logo-full-original.png` | Light | Unmodified source reference |
-| Symbol (Original Color) | `ikv-symbol.png` | White / Light Grey | Sticky header navigation (`40×40`) |
-| Symbol (Pure White) | `ikv-symbol-light.png` / `-512.png` | Deep Navy / Cobalt | Footer (`46×46`) & Preloader |
-| Browser & App Icons | `ikv-favicon-{16,32,64}.png`, `ikv-apple-touch-icon.png`, `ikv-icon-{192,512}.png` | Dark Navy Square | Tabs, bookmarks, iOS, `site.webmanifest` |
-| Social Share Card | `ikv-og-card.png` (`1200×630`) | Deep Navy + Cobalt | Open Graph (`og:image`) & Twitter/X (`twitter:image`) |
+| Master Archive | `kv-logo-full-original.png` | Light | Unmodified source reference |
+| Symbol (Original Color) | `kv-symbol.png` | White / Light Grey | Sticky header navigation (`40×40`) |
+| Symbol (Pure White) | `kv-symbol-light.png` / `-512.png` | Deep Navy / Cobalt | Footer (`46×46`) & Preloader |
+| Browser & App Icons | `kv-favicon-{16,32,64}.png`, `kv-apple-touch-icon.png`, `kv-icon-{192,512}.png` | Dark Navy Square | Tabs, bookmarks, iOS, `site.webmanifest` |
+| Social Share Card | `kv-og-card.png` (`1200×630`) | Deep Navy + Cobalt | Open Graph (`og:image`) & Twitter/X (`twitter:image`) |
 
 **Sizing & Clear-Space Tokens (`css/tokens.css`):**
 - `--logo-size-sm`: `32px`
@@ -300,10 +300,10 @@ Defined in **`css/components.css`** and **`css/style.css`**:
    - **7 Core Strengths index:** Search Engine Optimisation, Keyword Research, On-page SEO, Technical SEO and indexing, Competitor Analysis, Content Optimisation, Website Development
    - **Credentials strip:** Education (B.E. CSE, UCE BIT Campus Tiruchirapalli, CGPA 8.5, 2022–2026; HSC, Sri Vivekananda Matriculation HSS, Kallakurichi, 2020–2022), Certifications (*Google Ads for Beginners* Coursera Project Dec 2026, *Basics of Digital Marketing* UniAthena May 2026, *UI/UX Design* Simplilearn Apr 2024), Languages (*English*, *Tamil*).
 4. **Skills & Tools (`#skills`):** Credibility legend + 5 organised categories (*SEO & Digital Marketing* 3×2 capability matrix, *Analytics*, *Creative*, *Development*, *Paid Advertising* clearly distinguished as Foundational Knowledge). Zero fake percentages or rating bars.
-5. **Experience (`#experience`, cobalt editorial band):** **KYRAV DIGITAL** — Freelance Digital Marketing Executive (SEO & Web), Erode · 2025–2026. All 7 verified resume responsibilities listed cleanly.
+5. **Experience (`#experience`, cobalt editorial band):** **KYRAV DIGITAL** — Freelance Web Developer & SEO Analyst, Erode · 2025–2026. All 7 verified resume responsibilities listed cleanly.
 6. **Featured Projects (`#projects`):** Exactly 2 editorial case-study cards with desktop/mobile mockups, timelines, live URLs, and smooth transitions into dedicated pages.
 7. **Contact (`#contact`):** Conversion-focused heading, audience badges (*HR Recruiters*, *Marketing Teams*, *Freelance Clients*), direct email with copy button, LinkedIn, WhatsApp & Phone, Location, **exclusive Resume PDF download**, and live Formspree contact form.
-8. **Footer (`.site-footer`):** White IKV symbol logo, branding statement, navigation links, email/WhatsApp/LinkedIn, dynamic copyright year (`data-current-year`), and accessible **Back to top** button.
+8. **Footer (`.site-footer`):** White KV symbol logo, branding statement, navigation links, email/WhatsApp/LinkedIn, dynamic copyright year (`data-current-year`), and accessible **Back to top** button.
 
 ---
 
@@ -331,8 +331,8 @@ Both case studies follow a consistent **7-part agency structure** (`Overview →
 Engineered strictly with GPU-composited CSS (`transform`, `opacity`, `clip-path`) and lightweight Vanilla JS:
 
 - **Preloader (`js/preloader.js`):**
-  - Traces the exact outline of the supplied IKV symbol (`0ms`) → crossfades to the complete crisp white PNG symbol + verified quote (`580ms`) → eases progress bar to `100%` (`1500ms`) → smooth curtain exit (`1850ms` total).
-  - Quote (verified against *Management: Tasks, Responsibilities, Practices*, 1973): *"The aim of marketing is to know and understand the customer so well that the product or service fits him and sells itself."* — **Peter F. Drucker**
+  - Traces the exact outline of the supplied KV symbol (`0ms`) → crossfades to the complete crisp white PNG symbol + verified quote (`580ms`) → eases progress bar to `100%` (`1500ms`) → smooth curtain exit (`1850ms` total).
+  - Quote (speech to the Knight Foundation, 2008): *"The Web does not just connect machines, it connects people."* — **Tim Berners-Lee**
   - Plays **once per browser session** (`sessionStorage`); append `?preloader=1` to replay during testing.
   - Supports **Skip intro** button, `Escape` key dismissal, `3.4s` hard failsafe, and automatic bypass under `prefers-reduced-motion: reduce`.
 - **Hero Choreography:** Masked line-by-line headline reveal (`.hero-line__inner`) + curtain clip-path portrait entrance (`.hero-portrait-reveal`).
@@ -359,7 +359,7 @@ Engineered strictly with GPU-composited CSS (`transform`, `opacity`, `clip-path`
 
 | Page | Intent | Primary Keywords | Supporting Keywords |
 | :--- | :--- | :--- | :--- |
-| `/` | Navigational / Commercial | `Kaviyarasu Velu`, `SEO & Digital Marketing Specialist` | `Kaviyarasu Velu SEO`, `SEO Specialist portfolio`, `Digital Marketing Specialist portfolio`, `SEO and website development`, `SEO freelancer India`, `Freelance SEO specialist` |
+| `/` | Navigational / Commercial | `Kaviyarasu Velu`, `Web Developer & Digital Marketing Executive` | `Kaviyarasu Velu SEO`, `SEO Specialist portfolio`, `Digital Marketing Specialist portfolio`, `SEO and website development`, `SEO freelancer India`, `Freelance SEO specialist` |
 | `/projects/ashmijaincolor` | Informational / Proof | `Ashmija in Color case study`, `mural artist website SEO` | `on-page SEO case study`, `Supabase PostgreSQL website`, `Python AI review replies` |
 | `/projects/arun-prasath` | Informational / Proof | `Arun Prasath P personal branding website` | `responsive portfolio website`, `Formspree contact form Vercel`, `SEO implementation portfolio` |
 | `/404` | Error Handling | — (`noindex, follow`) | Not targeted for search |
@@ -368,9 +368,9 @@ Engineered strictly with GPU-composited CSS (`transform`, `opacity`, `clip-path`
 
 | Page | `<title>` | Canonical | Social Card |
 | :--- | :--- | :--- | :--- |
-| `/` | `Kaviyarasu Velu \| SEO & Digital Marketing Specialist` | `https://ikv.in/` | `ikv-og-card.png` (`1200×630`) |
-| `/projects/ashmijaincolor` | `Ashmija in Color — Case Study \| Kaviyarasu Velu` | `https://ikv.in/projects/ashmijaincolor` | `ikv-og-card.png` (`1200×630`) |
-| `/projects/arun-prasath` | `Arun Prasath Personal Branding Website — Case Study \| Kaviyarasu Velu` | `https://ikv.in/projects/arun-prasath` | `ikv-og-card.png` (`1200×630`) |
+| `/` | `Kaviyarasu Velu \| Web Developer & Digital Marketing Executive` | `https://kaviyarasuvelu.in/` | `kv-og-card.png` (`1200×630`) |
+| `/projects/ashmijaincolor` | `Ashmija in Color — Case Study \| Kaviyarasu Velu` | `https://kaviyarasuvelu.in/projects/ashmijaincolor` | `kv-og-card.png` (`1200×630`) |
+| `/projects/arun-prasath` | `Arun Prasath Personal Branding Website — Case Study \| Kaviyarasu Velu` | `https://kaviyarasuvelu.in/projects/arun-prasath` | `kv-og-card.png` (`1200×630`) |
 | `/404` | `Page Not Found (404) \| Kaviyarasu Velu` | *(omitted)* | `noindex, follow` |
 
 ### JSON-LD Structured Data (Validated Strict JSON)
@@ -378,7 +378,7 @@ Engineered strictly with GPU-composited CSS (`transform`, `opacity`, `clip-path`
 - **Both Case Studies:** `BreadcrumbList` + `CreativeWork` referencing `#person`, `dateCreated`, accurate descriptions, and technology keywords.
 
 ### Crawl Files & Headers
-- `robots.txt`: `Allow: /` + `Sitemap: https://ikv.in/sitemap.xml`.
+- `robots.txt`: `Allow: /` + `Sitemap: https://kaviyarasuvelu.in/sitemap.xml`.
 - `sitemap.xml`: Valid XML containing **only** the 3 canonical indexable URLs (excludes `/404` and redirect `/projects/ashmi-jain-color`).
 - `vercel.json`: Clean URLs, `301` redirect, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy`, and immutable 1-year caching for `/assets/*`.
 
@@ -388,11 +388,11 @@ Engineered strictly with GPU-composited CSS (`transform`, `opacity`, `clip-path`
 
 | Asset | Dimensions | Loading | Alt Text |
 | :--- | :--- | :--- | :--- |
-| `ikv-symbol.png` (header) | `40×40` | eager | `"IKV personal brand logo"` |
-| `ikv-symbol-light.png` (footer) | `46×46` | eager | `"IKV personal brand logo"` |
-| `ikv-symbol-light-512.png` (preloader) | `512×512` | eager | `""` (decorative inside `aria-hidden="true"`) |
+| `kv-symbol.png` (header) | `40×40` | eager | `"Kaviyarasu Velu logo"` |
+| `kv-symbol-light.png` (footer) | `46×46` | eager | `"Kaviyarasu Velu logo"` |
+| `kv-symbol-light-512.png` (preloader) | `512×512` | eager | `""` (decorative inside `aria-hidden="true"`) |
 | `kaviyarasu-portrait-800.jpg` (hero LCP) | `800×1046` | eager, `fetchpriority="high"` | `"Kaviyarasu Velu professional portrait"` |
-| `ikv-og-card.png` (meta) | `1200×630` | meta | Descriptive `og:image:alt` & `twitter:image:alt` per page |
+| `kv-og-card.png` (meta) | `1200×630` | meta | Descriptive `og:image:alt` & `twitter:image:alt` per page |
 | `ashmijaincolor-thumb.svg` | `1440×900` | lazy (cards) / eager + `fetchpriority="high"` (cover) | `"Placeholder desktop and mobile mockup for Ashmija in Color website"` |
 | `arun-prasath-thumb.svg` | `1440×900` | lazy (cards) / eager + `fetchpriority="high"` (cover) | `"Placeholder desktop and mobile mockup for Arun Prasath P personal branding website"` |
 | `assets/icons/tools/*.svg` (16 icons) | `36×36` | lazy | `"<Tool Name> logo"` |
@@ -430,7 +430,7 @@ Preview tips:
    ```powershell
    git init
    git add .
-   git commit -m "Launch-ready IKV.IN portfolio"
+   git commit -m "Launch-ready KAVIYARASUVELU.IN portfolio"
    git branch -M main
    git remote add origin https://github.com/vkavi0607/ikv.git
    git push -u origin main
@@ -438,8 +438,8 @@ Preview tips:
 2. **Import into Vercel:**
    - Go to [vercel.com/new](https://vercel.com/new) and import your GitHub repository.
    - Framework Preset: **Other** · Build Command: *(leave empty)* · Output Directory: `.`
-3. **Connect Custom Domain (`ikv.in`):**
-   - In Vercel Project Settings → **Domains**, add `ikv.in` and `www.ikv.in` (set `www.ikv.in` to permanently redirect to `https://ikv.in`).
+3. **Connect Custom Domain (`kaviyarasuvelu.in`):**
+   - In Vercel Project Settings → **Domains**, add `kaviyarasuvelu.in` and `www.kaviyarasuvelu.in` (set `www.kaviyarasuvelu.in` to permanently redirect to `https://kaviyarasuvelu.in`).
    - Update your domain registrar DNS records as instructed by Vercel and wait for HTTPS certificate issuance.
 4. **Verify All Live Routes:**
    - `/` · `/projects/ashmijaincolor` · `/projects/arun-prasath`
@@ -452,15 +452,15 @@ Preview tips:
 
 ## 18. Google Search Console & Post-Launch Checklist
 
-- [ ] Add **Domain property** `ikv.in` in Google Search Console and verify via DNS TXT record.
-- [ ] Submit `https://ikv.in/sitemap.xml` under **Sitemaps**.
+- [ ] Add **Domain property** `kaviyarasuvelu.in` in Google Search Console and verify via DNS TXT record.
+- [ ] Submit `https://kaviyarasuvelu.in/sitemap.xml` under **Sitemaps**.
 - [ ] Run **URL Inspection → Test Live URL → Request Indexing** for:
-  - `https://ikv.in/`
-  - `https://ikv.in/projects/ashmijaincolor`
-  - `https://ikv.in/projects/arun-prasath`
+  - `https://kaviyarasuvelu.in/`
+  - `https://kaviyarasuvelu.in/projects/ashmijaincolor`
+  - `https://kaviyarasuvelu.in/projects/arun-prasath`
 - [ ] Run **PageSpeed Insights** / **Lighthouse** (mobile & desktop) and record actual CWV scores.
 - [ ] Run **Rich Results Test** and **Schema Markup Validator** on the live URLs.
-- [ ] Verify social sharing previews on **LinkedIn Post Inspector** and **X Card Validator** (`ikv-og-card.png`).
+- [ ] Verify social sharing previews on **LinkedIn Post Inspector** and **X Card Validator** (`kv-og-card.png`).
 - [ ] Submit one live test message via the Contact form and confirm receipt in Formspree (`mnpvwlor`).
 
 ---
@@ -468,7 +468,7 @@ Preview tips:
 ## 19. Maintenance Guide & Pending Updates
 
 ### Already Integrated & Verified Locally
-- Official IKV symbol logo (light & dark variants, 6 favicon/app icon sizes, `site.webmanifest`, `1200×630` Open Graph card).
+- Official KV symbol logo (light & dark variants, 6 favicon/app icon sizes, `site.webmanifest`, `1200×630` Open Graph card).
 - Studio portrait (`kaviyarasu-portrait-800.jpg`), latest Resume PDF (`assets/documents/resume.pdf`), real LinkedIn & WhatsApp (`+91 8883094601`), live Formspree endpoint (`mnpvwlor`).
 - 16 official brand SVG tool logos + 11 official Lucide UI icons.
 - Modular design tokens (`css/tokens.css`, `0` hex leaks, `0` undefined vars), strict JSON-LD schema, `sitemap.xml`, `robots.txt`, `vercel.json`, and `.gitignore`.
@@ -481,4 +481,4 @@ Preview tips:
 
 ---
 
-© Kaviyarasu Velu · [https://ikv.in](https://ikv.in)
+© Kaviyarasu Velu · [https://kaviyarasuvelu.in](https://kaviyarasuvelu.in)

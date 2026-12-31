@@ -1,5 +1,5 @@
 /**
- * IKV.IN — Application Entry Point
+ * KAVIYARASUVELU.IN — Application Entry Point
  * Coordinates modular UI controllers cleanly with zero frameworks.
  */
 (function () {

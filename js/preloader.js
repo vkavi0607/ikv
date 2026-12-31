@@ -1,7 +1,7 @@
 /**
- * IKV.IN — Branded Preloader Controller
- * Traces the official IKV symbol outline, crossfades to the complete mark,
- * reveals the verified Peter F. Drucker quote, and transitions smoothly
+ * KAVIYARASUVELU.IN — Branded Preloader Controller
+ * Traces the official KV symbol outline, crossfades to the complete mark,
+ * reveals the verified Tim Berners-Lee quote, and transitions smoothly
  * into the homepage. Plays once per session and respects reduced motion.
  */
 window.IKVPreloader = (function () {

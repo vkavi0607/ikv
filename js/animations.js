@@ -1,5 +1,5 @@
 /**
- * IKV.IN — Scroll & Counter Animations
+ * KAVIYARASUVELU.IN — Scroll & Counter Animations
  * Uses IntersectionObserver for smooth, low-cost editorial reveals.
  */
 window.IKVAnimations = (function () {

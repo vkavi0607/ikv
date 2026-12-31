@@ -1,5 +1,5 @@
 /**
- * IKV.IN — Case Study Page Interactions
+ * KAVIYARASUVELU.IN — Case Study Page Interactions
  * Accessible lightbox preview for project imagery and screenshots.
  */
 window.IKVProject = (function () {

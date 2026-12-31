@@ -1,6 +1,6 @@
 /* ==========================================================================
-   IKV.IN — Design Tokens (Single Source of Truth)
-   Brand: Kaviyarasu Velu | SEO & Digital Marketing Specialist
+   KAVIYARASUVELU.IN — Design Tokens (Single Source of Truth)
+   Brand: Kaviyarasu Velu | Web Developer & Digital Marketing Executive
    Editorial palette: White / Off-White / Light Grey / Cobalt / Deep Navy
    ========================================================================== */
 
@@ -8,13 +8,13 @@
   /* ------------------------------------------------------------------------
      1. Brand & Logo Identity Tokens
      ------------------------------------------------------------------------ */
-  /* Reference hue of supplied IKV symbol (never recolor the light-surface asset) */
+  /* Reference hue of supplied KV symbol (never recolor the light-surface asset) */
   --brand-emerald: #006B58;
   --logo-size-sm: 32px;
   --logo-size-md: 40px;
   --logo-size-lg: 46px;
   --logo-size-preloader: clamp(92px, 12vw, 122px);
-  /* Minimum clear space around the IKV symbol = 0.25x symbol height */
+  /* Minimum clear space around the KV symbol = 0.25x symbol height */
   --logo-clear-space: 0.625rem;
 
   /* ------------------------------------------------------------------------
